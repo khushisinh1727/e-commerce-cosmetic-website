@@ -1,0 +1,59 @@
+/* Color Palette */
+
+/* Primary Colors */
+:root {
+    --primary-color: #fdfbf8; /* Main primary color */
+    --secondary-color: #B47B84; /* Secondary color */
+    --background-color: #fcf6f1; /* Background color */
+    --accent-color: #dba39a; /* Accent background color */
+    --text-color: #343a40; /* Main text color */
+    --text-secondary-color: #6c757d; /* Secondary text color */
+    --button-color: #752c48; /* Button color */
+    --button-text-color: #ffffff; /* Button text color */
+  }
+  #fdf6f0
+  /* Example Usage */
+  /* .btn-primary {
+    background-color: var(--button-color);
+    color: var(--button-text-color);
+    border: 1px solid var(--button-color);
+  } */
+  *, *::before, *::after {
+    box-sizing: border-box;
+}
+*{
+  font-family: "Belleza", sans-serif;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  outline: none;
+  border: none;
+  text-transform: capitalize;
+}
+body {
+    font-size: 16px;
+    line-height: 1.5;
+}
+.container {
+  max-width: 1440x;
+  padding-inline: 80px;
+  margin-inline: auto;
+  position: relative;
+}
+.logo img,
+.logo svg,
+.logo iframe {
+    width: 100%; /* Ensure the image, svg, and iframe fills its container */
+    min-width: 100px; /* Set a minimum width for the image, svg, and iframe */
+    height: auto; /* Maintain aspect ratio */
+}
+li, ul, a{
+  text-decoration: none;
+  list-style: none;
+  padding-left: 0;
+}
+button{
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
